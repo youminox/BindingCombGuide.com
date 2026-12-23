@@ -35,8 +35,7 @@ export default function AffiliateDisclosurePage() {
           When you click a product comparison button or contextual recommendation card on{" "}
           {SITE_DOMAIN} and complete an eligible purchase on Amazon, we may receive a small
           commission at strictly zero additional cost to you. Every outbound commercial Amazon link
-          is marked with <code>rel=&quot;nofollow sponsored&quot;</code> in full compliance with
-          Google Search Essentials and FTC endorsement guidelines.
+          is clearly disclosed as an affiliate link in full compliance with FTC endorsement guidelines.
         </p>
         <p>
           Affiliate commissions never influence our spine caliper formulas, comb diameter clearances,
