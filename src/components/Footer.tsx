@@ -16,8 +16,7 @@ export default function Footer() {
               small print shops.
             </p>
             <p className="mt-4 text-[11px] leading-relaxed text-slate-400">
-              Operated by <strong className="text-slate-200">{LEGAL_OWNER.name}</strong>, domiciled
-              in {LEGAL_OWNER.location}. Contact:{" "}
+              Domiciled in {LEGAL_OWNER.location}. Contact:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="text-amber-300 underline">
                 {LEGAL_OWNER.email}
               </a>
@@ -71,6 +70,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+                  Site Owner (Charlie Lingan)
+                </Link>
+              </li>
+              <li>
                 <Link href="/affiliate-disclosure/" className="hover:text-white">
                   Amazon Affiliate Disclosure
                 </Link>
@@ -101,8 +105,14 @@ export default function Footer() {
             standards are verified against manufacturer technical documentation.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned by {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.location}). All rights reserved.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-amber-300/60 underline-offset-2 hover:text-amber-300 transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All rights reserved.
           </p>
         </div>
       </div>
